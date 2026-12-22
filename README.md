@@ -36,40 +36,50 @@ python-for-ai/
 
 ---
 
+
+
+
 ## 🚀 Key Topics Covered
 
-### 1. Foundations & Core Concepts (`hello.py`, `control_flows.py`)
+### 1. Object-Oriented Programming (OOP) (`classes/`)
+- **Classes & Objects**: Blueprints for defining custom data types with attributes and instance methods using `self`.
+- **Core Pillars of OOP**:
+  - **Encapsulation**: Bundling data and methods together and controlling access.
+  - **Inheritance**: Reusing code by creating child classes from parent classes.
+  - **Polymorphism**: Using unified interfaces for different data types or object subclasses.
+
+### 2. Foundations & Core Concepts (`hello.py`, `control_flows.py`)
 - **Syntax & Style**: Adhering to PEP 8 standards, proper indentation, and naming conventions.
 - **Data Types**: Working with Integers, Floats, Strings, and Booleans.
 - **Control Flow**: Implementing decisions using `if...elif...else`, `match...case`, and dictionary/class-based switch patterns.
 - **Loops**: Iterating using `for` and `while` loops, with ranges and collections.
 
-### 2. Data Structures (`data_structures.py`)
+### 3. Data Structures (`data_structures.py`)
 - **Lists**: Ordered, mutable collections with comprehensive indexing, slicing, and methods.
 - **Tuples**: Ordered, immutable sequences ideal for fixed data and tuple unpacking.
 - **Dictionaries**: Fast lookups via key-value pairs, nested dictionaries, and dictionary methods.
 - **Sets**: Unordered collections of unique values with powerful set operations (union, intersection, difference).
 
-### 3. Functions & Scope (`functions_1.py`, `functions_2.py`)
+### 4. Functions & Scope (`functions_1.py`, `functions_2.py`)
 - **Reusability**: Creating and invoking functions with type hinting.
 - **Parameters & Arguments**: Positional, keyword, and default parameters.
 - **Scope**: Understanding local vs. global variables and proper state management.
 - **Advanced Return**: Returning multiple values via tuples and handling mutable default arguments safely.
 
-### 4. Error Handling & File Operations (`exception_handling.py`, `file_handling.py`)
+### 5. Error Handling & File Operations (`exception_handling.py`, `file_handling.py`)
 - **Exception Handling**: Graceful error handling using `try`, `except`, `else`, `finally`, and logging modules.
 - **File I/O**: Safe file handling using context managers (`with` statement) for reading, writing (`w`), and appending (`a`).
 
-### 5. Modules, Packages & Environment (`external_tools.py`)
+### 6. Modules, Packages & Environment (`external_tools.py`)
 - **Standard Library**: Leveraging built-in modules (`math`, `random`, `datetime`, `os`, `json`).
 - **Package Management**: Installing and managing libraries using `pip` and maintaining `requirements.txt`.
 - **Environment Variables**: Securing API keys and sensitive credentials using `python-dotenv`.
 
-### 6. Databases (`database.py`)
+### 7. Databases (`database.py`)
 - **SQLite3**: Creating lightweight relational databases.
 - **CRUD Operations**: Executing parameterized SQL queries for creation, bulk inserts, updates, deletes, and data retrieval (`fetchall`).
 
-### 7. APIs & Web Requests (`learn_requests.py`, `working_with_apis.py`, `working_with_data.py`)
+### 8. APIs & Web Requests (`learn_requests.py`, `working_with_apis.py`, `working_with_data.py`)
 - **HTTP Methods**: Communicating with web servers and REST APIs using `GET`, `POST`, `PUT`, `PATCH`, and `DELETE`.
 - **API Integrations**:
   - Fetching weather forecasts using the Open-Meteo API.
