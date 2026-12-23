@@ -1,20 +1,17 @@
-def calculate_total(items):
-    total = 0
-    for item in items:
-        total += item["price"] * item["quantity"]
-    return total
+import os
+from dotenv import load_dotenv
+
+# Load Environment Variables
+load_dotenv(".env")
 
 
-shopping_cart = [
-    {
-        "name": "apple",
-        "price": 0.5,
-        "quantity": 6,
-    },
-    {
-        "name": "banana",
-        "price": 0.3,
-        "quantity": 8,
-    },
-]
-print(calculate_total(shopping_cart))
+# Get API Key
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
+
+if not GROQ_API_KEY:
+    print("Please set GROQ_API_KEY in .env file")
+    exit(1)
+
+# Use the API
+headers = {"Authorization": f"Bearer {GROQ_API_KEY}"}
+# Make your API calls...
